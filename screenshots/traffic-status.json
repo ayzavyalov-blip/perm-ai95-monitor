@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T18:01:27.215Z",
+  "generated_at": "2026-12-05T01:00:56.169Z",
   "mode": "station_specific_precise",
   "note": "Скриншоты пробок являются вспомогательным визуальным слоем и не подтверждают наличие АИ-95.",
   "targets": [
@@ -26,8 +26,8 @@
       "ok": true,
       "status": "screenshot_saved",
       "screenshot_path": "screenshots/stations/perm-general-yandex.png",
-      "started_at": "2026-12-04T18:00:38.517Z",
-      "finished_at": "2026-12-04T18:01:01.893Z",
+      "started_at": "2026-12-05T01:00:08.532Z",
+      "finished_at": "2026-12-05T01:00:31.003Z",
       "message": "Скриншот сохранён. Для общего обзора использован /probki с центром Перми."
     },
     {
@@ -39,8 +39,8 @@
       "ok": true,
       "status": "screenshot_saved",
       "screenshot_path": "screenshots/stations/perm-general-2gis.png",
-      "started_at": "2026-12-04T18:01:01.893Z",
-      "finished_at": "2026-12-04T18:01:27.195Z",
+      "started_at": "2026-12-05T01:00:31.003Z",
+      "finished_at": "2026-12-05T01:00:56.142Z",
       "message": "Скриншот сохранён. Это визуальный слой пробок, не подтверждение наличия АИ-95."
     }
   ]
