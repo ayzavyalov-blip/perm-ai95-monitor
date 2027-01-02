@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T13:57:54.504Z",
+  "generated_at": "2027-01-02T19:29:33.253Z",
   "url": "https://gdebenz.ru/perm",
   "screenshot_path": "screenshots/gdebenz-public.png",
   "step_screenshots_dir": "screenshots/gdebenz/",
@@ -10,9 +10,9 @@
   "cards_found_dom": 21,
   "cards_found_lines": 19,
   "observations_count": 14,
-  "precise_count": 11,
-  "house_count": 11,
-  "street_only_count": 2,
-  "message": "ГдеБЕНЗ UI: собрано 14 карточек; DOM-карт: 21; line-карт: 19; точных: 11; с домом: 11; только улица: 2.",
+  "precise_count": 0,
+  "house_count": 0,
+  "street_only_count": 12,
+  "message": "ГдеБЕНЗ UI: собрано 14 карточек; DOM-карт: 21; line-карт: 19; точных: 0; с домом: 0; только улица: 12.",
   "page_error": null
 }
